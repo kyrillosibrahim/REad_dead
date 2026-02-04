@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0; visibility: hidden;">
+  <defs>
+    <filter id="roughBorder" x="-50%" y="-50%" width="200%" height="200%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="4" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </defs>
+</svg>
+
+<div class="containt">
+  <div #cont class="first_section">
+    <div #deling class="text_deling">
+      <h4>Kyrillos</h4>
+      <h4>ibrahim</h4>
+    </div>
+    <img #box src="./assets/home.png">
+    <div #reddead class="third_section">
+          <div  class="text_deling">
+        <h4>RED DEAD</h4>
+        <h4>RED-EMPITION</h4>
+      </div>
+    </div>
+  </div>
+
+</div>
